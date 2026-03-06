@@ -1,0 +1,29 @@
+﻿  main.cpp
+C:\Users\Wths30804\Desktop\C Game\renderer.h(5,10): error C1083: include ファイルを開けません。'SDL3/SDL.h':No such file or directory
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+  game.cpp
+C:\Users\Wths30804\Desktop\C Game\renderer.h(5,10): error C1083: include ファイルを開けません。'SDL3/SDL.h':No such file or directory
+  (ソース ファイル 'game.cpp' をコンパイルしています)
+  
+  player.cpp
+  enemy.cpp
+C:\Users\Wths30804\Desktop\C Game\enemy.cpp(42,32): warning C4100: 'playerAttack': 参照されないパラメーター
+  battle.cpp
+  map.cpp
+C:\Users\Wths30804\Desktop\C Game\renderer.h(5,10): error C1083: include ファイルを開けません。'SDL3/SDL.h':No such file or directory
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+  input.cpp
+  renderer.cpp
+C:\Users\Wths30804\Desktop\C Game\renderer.h(5,10): error C1083: include ファイルを開けません。'SDL3/SDL.h':No such file or directory
+  (ソース ファイル 'renderer.cpp' をコンパイルしています)
+  
+  sprite.cpp
+C:\Users\Wths30804\Desktop\C Game\renderer.h(5,10): error C1083: include ファイルを開けません。'SDL3/SDL.h':No such file or directory
+  (ソース ファイル 'sprite.cpp' をコンパイルしています)
+  
+  text_renderer.cpp
+C:\Users\Wths30804\Desktop\C Game\text_renderer.h(5,10): error C1083: include ファイルを開けません。'SDL3/SDL.h':No such file or directory
+  (ソース ファイル 'text_renderer.cpp' をコンパイルしています)
+  
